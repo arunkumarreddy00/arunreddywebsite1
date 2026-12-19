@@ -204,7 +204,7 @@ a {
     background: linear-gradient(145deg, #171717, #0b0b0b);
     text-align: center;
     z-index: 2;
-    animation: float 5s ease-in-out infinite;
+    animation: float 5s ease-in-out infinite; */
     box-shadow: 0 20px 80px rgba(0,0,0,0.5);
 }
 
