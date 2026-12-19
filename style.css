@@ -764,7 +764,7 @@ footer p {
 
     .navbar nav.active {
         display: flex;
-        animation: fadeUp 0.3s ease;
+      
     }
 
     .hero {
